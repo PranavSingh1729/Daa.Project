@@ -1,0 +1,5 @@
+101|1|Bottle|bottle|blue|hostel campus
+102|1|wallet|wallet|black|food shop
+103|2|wallet|WAllet|Black|food shop
+104|1|water bottle|bottle|blue|library
+105|2|blue bottle|bottle|blue|canteen
